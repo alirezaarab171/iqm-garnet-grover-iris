@@ -1,0 +1,120 @@
+{
+    "project": "Grover-IQM",
+    "backend": "garnet",
+    "environment": {
+        "python": "3.13.3",
+        "qiskit": "2.1.2",
+        "qiskit_installed": "2.1.2",
+        "qiskit_aer": "0.17.2",
+        "iqm_client": "37.0.0",
+        "platform": "Windows-11-10.0.26100-SP0",
+        "timestamp_utc": "2026-11-28T22:45:18.376431+00:00"
+    },
+    "dataset": {
+        "name": "Iris",
+        "pilot_records": 8,
+        "target_records": 2,
+        "logical_qubits": 3
+    },
+    "target_states": [
+        "110",
+        "111"
+    ],
+    "physical_layout": [
+        0,
+        4,
+        1
+    ],
+    "ideal_simulation": {
+        "grover_counts": {
+            "110": 4051,
+            "111": 4141
+        },
+        "grover_statistics": {
+            "total_shots": 8192,
+            "target_counts": 8192,
+            "success_rate": 1.0
+        },
+        "control_counts": {
+            "111": 1009,
+            "100": 1036,
+            "110": 982,
+            "000": 998,
+            "011": 1049,
+            "001": 1040,
+            "101": 1077,
+            "010": 1001
+        },
+        "control_statistics": {
+            "total_shots": 8192,
+            "target_counts": 1991,
+            "success_rate": 0.2430419921875
+        }
+    },
+    "hardware": {
+        "grover": {
+            "job_id": "01a22445-3454-7431-8a42-1a731c080c7b",
+            "counts": {
+                "111": 54,
+                "110": 61,
+                "101": 5,
+                "100": 2,
+                "011": 5,
+                "010": 1
+            },
+            "statistics": {
+                "total_shots": 128,
+                "target_counts": 115,
+                "success_rate": 0.8984375
+            },
+            "wilson_95_ci": [
+                0.8339751366963888,
+                0.9396813512731592
+            ]
+        },
+        "matched_control": {
+            "job_id": "01a2244e-21c9-738f-83e7-15ee3f42ccd4",
+            "counts": {
+                "110": 19,
+                "011": 14,
+                "001": 19,
+                "000": 13,
+                "100": 24,
+                "101": 18,
+                "111": 10,
+                "010": 11
+            },
+            "statistics": {
+                "total_shots": 128,
+                "target_counts": 29,
+                "success_rate": 0.2265625
+            },
+            "wilson_95_ci": [
+                0.16263248458646726,
+                0.30642678837560766
+            ]
+        }
+    },
+    "comparison": {
+        "absolute_difference": 0.671875,
+        "fisher_exact_p_value": 2.6124955668275977e-29,
+        "odds_ratio": 30.19893899204244,
+        "fisher_table": [
+            [
+                115,
+                13
+            ],
+            [
+                29,
+                99
+            ]
+        ]
+    },
+    "limitations": [
+        "Only eight pilot records were used.",
+        "The oracle explicitly marks two preselected states.",
+        "The current experiment does not establish quantum speedup.",
+        "Only one Grover and one matched-control hardware job are included.",
+        "Repeated hardware trials and larger datasets are required."
+    ]
+}

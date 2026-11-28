@@ -1,0 +1,27 @@
+{
+    "job_id": "01a2244e-21c9-738f-83e7-15ee3f42ccd4",
+    "backend": "IQM Garnet",
+    "experiment": "Matched Uniform Control",
+    "physical_qubits": [
+        0,
+        1,
+        4
+    ],
+    "shots": 128,
+    "target_states": [
+        "110",
+        "111"
+    ],
+    "counts": {
+        "110": 19,
+        "011": 14,
+        "001": 19,
+        "000": 13,
+        "100": 24,
+        "101": 18,
+        "111": 10,
+        "010": 11
+    },
+    "target_counts": 29,
+    "success_rate": 0.2265625
+}

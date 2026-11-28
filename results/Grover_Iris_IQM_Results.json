@@ -1,0 +1,22 @@
+{
+    "job_id": "01a22445-3454-7431-8a42-1a731c080c7b",
+    "backend": "IQM Garnet",
+    "algorithm": "Grover",
+    "dataset": "Iris",
+    "logical_qubits": 3,
+    "shots": 128,
+    "target_states": [
+        "110",
+        "111"
+    ],
+    "counts": {
+        "111": 54,
+        "110": 61,
+        "101": 5,
+        "100": 2,
+        "011": 5,
+        "010": 1
+    },
+    "target_counts": 115,
+    "success_rate": 0.8984375
+}
